@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_178fe7d9bfd9ae8927182e6ccae27204 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_178fe7d9bfd9ae8927182e6ccae27204" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_178fe7d9bfd9ae8927182e6ccae27204 = L.map(
+                "map_178fe7d9bfd9ae8927182e6ccae27204",
+                {
+                    center: [47.4979, 19.0402],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 13,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_dbd1124dc69cf73a7402333c062d3491 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var marker_5960748a4b6a06122c88644a5d372fb1 = L.marker(
+                [47.502, 19.0346],
+                {}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var icon_b368a8375d57f6f8e1fa0466e2cdced1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_5960748a4b6a06122c88644a5d372fb1.setIcon(icon_b368a8375d57f6f8e1fa0466e2cdced1);
+        
+    
+        var popup_ff297ea2a905217929bc4743c9d89735 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f6cc939334d8a064f7375d60f308e12a = $(`<div id="html_f6cc939334d8a064f7375d60f308e12a" style="width: 100.0%; height: 100.0%;">1. Bastionul Pescarilor</div>`)[0];
+            popup_ff297ea2a905217929bc4743c9d89735.setContent(html_f6cc939334d8a064f7375d60f308e12a);
+        
+
+        marker_5960748a4b6a06122c88644a5d372fb1.bindPopup(popup_ff297ea2a905217929bc4743c9d89735)
+        ;
+
+        
+    
+    
+            marker_5960748a4b6a06122c88644a5d372fb1.bindTooltip(
+                `<div>
+                     1. Bastionul Pescarilor
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_affcf070a33b19b82bb1515f8c88ac8a = L.marker(
+                [47.5026, 19.0349],
+                {}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var icon_208d2870a9bca47d8457943c4f45293f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_affcf070a33b19b82bb1515f8c88ac8a.setIcon(icon_208d2870a9bca47d8457943c4f45293f);
+        
+    
+        var popup_048149678ca8897de0ccc07b8ab97643 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c7ea736a7e2c506758ccd99d853fdcd1 = $(`<div id="html_c7ea736a7e2c506758ccd99d853fdcd1" style="width: 100.0%; height: 100.0%;">2. Biserica Mátyás</div>`)[0];
+            popup_048149678ca8897de0ccc07b8ab97643.setContent(html_c7ea736a7e2c506758ccd99d853fdcd1);
+        
+
+        marker_affcf070a33b19b82bb1515f8c88ac8a.bindPopup(popup_048149678ca8897de0ccc07b8ab97643)
+        ;
+
+        
+    
+    
+            marker_affcf070a33b19b82bb1515f8c88ac8a.bindTooltip(
+                `<div>
+                     2. Biserica Mátyás
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cabb58eab7647d86aa871ccd00d51dd1 = L.marker(
+                [47.4977, 19.0299],
+                {}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var icon_2c4bf51be26c02e242cbce55978f1fd0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_cabb58eab7647d86aa871ccd00d51dd1.setIcon(icon_2c4bf51be26c02e242cbce55978f1fd0);
+        
+    
+        var popup_0e9ebbada9dc2bf984d38f5666a9b2c0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8e19c0cf84cd677e1be8654bc858e125 = $(`<div id="html_8e19c0cf84cd677e1be8654bc858e125" style="width: 100.0%; height: 100.0%;">3. Promenada Tóth Árpád</div>`)[0];
+            popup_0e9ebbada9dc2bf984d38f5666a9b2c0.setContent(html_8e19c0cf84cd677e1be8654bc858e125);
+        
+
+        marker_cabb58eab7647d86aa871ccd00d51dd1.bindPopup(popup_0e9ebbada9dc2bf984d38f5666a9b2c0)
+        ;
+
+        
+    
+    
+            marker_cabb58eab7647d86aa871ccd00d51dd1.bindTooltip(
+                `<div>
+                     3. Promenada Tóth Árpád
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_54e2fdc38faa4cabf162656f17828b35 = L.marker(
+                [47.4966, 19.0399],
+                {}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var icon_69f61bf47e2e415753b09bc847be9812 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_54e2fdc38faa4cabf162656f17828b35.setIcon(icon_69f61bf47e2e415753b09bc847be9812);
+        
+    
+        var popup_4873da0d32937552a0ca878d98013df1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2a11ccc86df1d7294531ce5b86bef4f6 = $(`<div id="html_2a11ccc86df1d7294531ce5b86bef4f6" style="width: 100.0%; height: 100.0%;">4. Castelul Buda</div>`)[0];
+            popup_4873da0d32937552a0ca878d98013df1.setContent(html_2a11ccc86df1d7294531ce5b86bef4f6);
+        
+
+        marker_54e2fdc38faa4cabf162656f17828b35.bindPopup(popup_4873da0d32937552a0ca878d98013df1)
+        ;
+
+        
+    
+    
+            marker_54e2fdc38faa4cabf162656f17828b35.bindTooltip(
+                `<div>
+                     4. Castelul Buda
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3acba184ba528ebec3744f4984370455 = L.marker(
+                [47.4971, 19.0393],
+                {}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var icon_cc62002ca7bceab8ad91737bbe8eb92a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_3acba184ba528ebec3744f4984370455.setIcon(icon_cc62002ca7bceab8ad91737bbe8eb92a);
+        
+    
+        var popup_7ba9eb70f97c31c8fc54c0c7897abe81 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_67e2a3782e47fb4d85624f7b00c39dde = $(`<div id="html_67e2a3782e47fb4d85624f7b00c39dde" style="width: 100.0%; height: 100.0%;">Prânz – Leo Rooftop</div>`)[0];
+            popup_7ba9eb70f97c31c8fc54c0c7897abe81.setContent(html_67e2a3782e47fb4d85624f7b00c39dde);
+        
+
+        marker_3acba184ba528ebec3744f4984370455.bindPopup(popup_7ba9eb70f97c31c8fc54c0c7897abe81)
+        ;
+
+        
+    
+    
+            marker_3acba184ba528ebec3744f4984370455.bindTooltip(
+                `<div>
+                     Prânz – Leo Rooftop
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_fbee715d5ba88cda362c56565d1bc239 = L.marker(
+                [47.5145, 19.077],
+                {}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var icon_8e7d31287060fbb8bf88208424c0df7c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_fbee715d5ba88cda362c56565d1bc239.setIcon(icon_8e7d31287060fbb8bf88208424c0df7c);
+        
+    
+        var popup_559120431414002da84bcfbe2eb6291d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_82a70cfe68eef1f4fe5e50f63b48d23e = $(`<div id="html_82a70cfe68eef1f4fe5e50f63b48d23e" style="width: 100.0%; height: 100.0%;">5. Piața Eroilor</div>`)[0];
+            popup_559120431414002da84bcfbe2eb6291d.setContent(html_82a70cfe68eef1f4fe5e50f63b48d23e);
+        
+
+        marker_fbee715d5ba88cda362c56565d1bc239.bindPopup(popup_559120431414002da84bcfbe2eb6291d)
+        ;
+
+        
+    
+    
+            marker_fbee715d5ba88cda362c56565d1bc239.bindTooltip(
+                `<div>
+                     5. Piața Eroilor
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_866346bd057a0cd2799a0394aa7cf417 = L.marker(
+                [47.514, 19.0779],
+                {}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var icon_735404c65de5ef4e04b06f6d32c68bd7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_866346bd057a0cd2799a0394aa7cf417.setIcon(icon_735404c65de5ef4e04b06f6d32c68bd7);
+        
+    
+        var popup_ebe21831b3fb2aa048a505592346db8d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7fa8845edeae3570e8b8333982757c84 = $(`<div id="html_7fa8845edeae3570e8b8333982757c84" style="width: 100.0%; height: 100.0%;">6. Castelul Vajdahunyad</div>`)[0];
+            popup_ebe21831b3fb2aa048a505592346db8d.setContent(html_7fa8845edeae3570e8b8333982757c84);
+        
+
+        marker_866346bd057a0cd2799a0394aa7cf417.bindPopup(popup_ebe21831b3fb2aa048a505592346db8d)
+        ;
+
+        
+    
+    
+            marker_866346bd057a0cd2799a0394aa7cf417.bindTooltip(
+                `<div>
+                     6. Castelul Vajdahunyad
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4c81b1ff9d97e20ded30a75586f455f2 = L.marker(
+                [47.5189, 19.081],
+                {}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var icon_2ddd96c4c8f7334b44b06379c1609fb4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_4c81b1ff9d97e20ded30a75586f455f2.setIcon(icon_2ddd96c4c8f7334b44b06379c1609fb4);
+        
+    
+        var popup_1b62a80221cdce8eca5a7160e16fda70 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0644fc19bc03e8c881667f393195a17a = $(`<div id="html_0644fc19bc03e8c881667f393195a17a" style="width: 100.0%; height: 100.0%;">7. Băile Széchenyi</div>`)[0];
+            popup_1b62a80221cdce8eca5a7160e16fda70.setContent(html_0644fc19bc03e8c881667f393195a17a);
+        
+
+        marker_4c81b1ff9d97e20ded30a75586f455f2.bindPopup(popup_1b62a80221cdce8eca5a7160e16fda70)
+        ;
+
+        
+    
+    
+            marker_4c81b1ff9d97e20ded30a75586f455f2.bindTooltip(
+                `<div>
+                     7. Băile Széchenyi
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a4c711d372ec236af75f01c0d2b7c155 = L.marker(
+                [47.4979, 19.0645],
+                {}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var icon_48ff958d519d92821a68867c8ef9f2c4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_a4c711d372ec236af75f01c0d2b7c155.setIcon(icon_48ff958d519d92821a68867c8ef9f2c4);
+        
+    
+        var popup_8781fa1f87b05d55a85172056e19d679 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ea1e97b20f5b69e515ee7dc1a18d7ae3 = $(`<div id="html_ea1e97b20f5b69e515ee7dc1a18d7ae3" style="width: 100.0%; height: 100.0%;">8. Street Food Karavan</div>`)[0];
+            popup_8781fa1f87b05d55a85172056e19d679.setContent(html_ea1e97b20f5b69e515ee7dc1a18d7ae3);
+        
+
+        marker_a4c711d372ec236af75f01c0d2b7c155.bindPopup(popup_8781fa1f87b05d55a85172056e19d679)
+        ;
+
+        
+    
+    
+            marker_a4c711d372ec236af75f01c0d2b7c155.bindTooltip(
+                `<div>
+                     8. Street Food Karavan
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3f8cb4a645be6b8d17b7cff2cf3fc464 = L.marker(
+                [47.4977, 19.065],
+                {}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+    
+            var icon_0473d86b139311285f26c4cefd18b3c3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_3f8cb4a645be6b8d17b7cff2cf3fc464.setIcon(icon_0473d86b139311285f26c4cefd18b3c3);
+        
+    
+        var popup_05f51bbf8fbb9c273617e1a9e790e9eb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1129cbf164e0bcc7058cc8b14aa3c227 = $(`<div id="html_1129cbf164e0bcc7058cc8b14aa3c227" style="width: 100.0%; height: 100.0%;">9. Ruin Bar Szimpla Kert</div>`)[0];
+            popup_05f51bbf8fbb9c273617e1a9e790e9eb.setContent(html_1129cbf164e0bcc7058cc8b14aa3c227);
+        
+
+        marker_3f8cb4a645be6b8d17b7cff2cf3fc464.bindPopup(popup_05f51bbf8fbb9c273617e1a9e790e9eb)
+        ;
+
+        
+    
+    
+            marker_3f8cb4a645be6b8d17b7cff2cf3fc464.bindTooltip(
+                `<div>
+                     9. Ruin Bar Szimpla Kert
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_f21f0fda6d2340d8161f4339ffcee39f = L.polyline(
+                [[47.502, 19.0346], [47.5026, 19.0349], [47.4977, 19.0299], [47.4966, 19.0399], [47.4971, 19.0393], [47.5145, 19.077], [47.514, 19.0779], [47.5189, 19.081], [47.4979, 19.0645], [47.4977, 19.065]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_178fe7d9bfd9ae8927182e6ccae27204);
+        
+</script>
+</html>

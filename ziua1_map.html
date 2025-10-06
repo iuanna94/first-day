@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b1da0f3ae2ec6d37bd039ddb7bdaf830 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b1da0f3ae2ec6d37bd039ddb7bdaf830" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b1da0f3ae2ec6d37bd039ddb7bdaf830 = L.map(
+                "map_b1da0f3ae2ec6d37bd039ddb7bdaf830",
+                {
+                    center: [47.4979, 19.0402],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 13,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_fc749929e046b3480a25a9f32692641f = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var marker_8d38b7e5f1b074c5b3fafbc9ec655e1f = L.marker(
+                [47.5076, 19.0452],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_7c1fb10a4344a85133e77c4c221906a2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8d38b7e5f1b074c5b3fafbc9ec655e1f.setIcon(icon_7c1fb10a4344a85133e77c4c221906a2);
+        
+    
+        var popup_dcc0e63169a3daca5dc9e3c5206e3ca7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9d596b6470d32ab5a310fc697f9cd77d = $(`<div id="html_9d596b6470d32ab5a310fc697f9cd77d" style="width: 100.0%; height: 100.0%;">1. Parlamentul Ungariei</div>`)[0];
+            popup_dcc0e63169a3daca5dc9e3c5206e3ca7.setContent(html_9d596b6470d32ab5a310fc697f9cd77d);
+        
+
+        marker_8d38b7e5f1b074c5b3fafbc9ec655e1f.bindPopup(popup_dcc0e63169a3daca5dc9e3c5206e3ca7)
+        ;
+
+        
+    
+    
+            marker_8d38b7e5f1b074c5b3fafbc9ec655e1f.bindTooltip(
+                `<div>
+                     1. Parlamentul Ungariei
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_34c35b3a6b544c367e22367ea691e7d2 = L.marker(
+                [47.5062, 19.0496],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_bdd57c514cd1fe9a1b146bc7369b8b52 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_34c35b3a6b544c367e22367ea691e7d2.setIcon(icon_bdd57c514cd1fe9a1b146bc7369b8b52);
+        
+    
+        var popup_46752e5524676cd262af7dafcf36df2f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_dbe38625de614909a636cbdb436753c8 = $(`<div id="html_dbe38625de614909a636cbdb436753c8" style="width: 100.0%; height: 100.0%;">2. Memorial Ocupație Germană</div>`)[0];
+            popup_46752e5524676cd262af7dafcf36df2f.setContent(html_dbe38625de614909a636cbdb436753c8);
+        
+
+        marker_34c35b3a6b544c367e22367ea691e7d2.bindPopup(popup_46752e5524676cd262af7dafcf36df2f)
+        ;
+
+        
+    
+    
+            marker_34c35b3a6b544c367e22367ea691e7d2.bindTooltip(
+                `<div>
+                     2. Memorial Ocupație Germană
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b2b106a8b0b166d0a8d964f69614e33a = L.marker(
+                [47.5065, 19.0501],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_734b0a0a15454690f67d17afda55208c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b2b106a8b0b166d0a8d964f69614e33a.setIcon(icon_734b0a0a15454690f67d17afda55208c);
+        
+    
+        var popup_d7213364e9f1269f133966ac46b26853 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_30e4c18d9383c3878cde0507399686ae = $(`<div id="html_30e4c18d9383c3878cde0507399686ae" style="width: 100.0%; height: 100.0%;">3. Statuia Ronald Reagan</div>`)[0];
+            popup_d7213364e9f1269f133966ac46b26853.setContent(html_30e4c18d9383c3878cde0507399686ae);
+        
+
+        marker_b2b106a8b0b166d0a8d964f69614e33a.bindPopup(popup_d7213364e9f1269f133966ac46b26853)
+        ;
+
+        
+    
+    
+            marker_b2b106a8b0b166d0a8d964f69614e33a.bindTooltip(
+                `<div>
+                     3. Statuia Ronald Reagan
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3f30c9e21af6043d5837f4a888d44ad5 = L.marker(
+                [47.5047, 19.0445],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_d8c3bd0e871f251c85babca47b8fd276 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_3f30c9e21af6043d5837f4a888d44ad5.setIcon(icon_d8c3bd0e871f251c85babca47b8fd276);
+        
+    
+        var popup_1050a67fb3542a7e000d1ef9850e5550 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3f4e1193aebe46fb354fbd94e5a4489a = $(`<div id="html_3f4e1193aebe46fb354fbd94e5a4489a" style="width: 100.0%; height: 100.0%;">4. Pantofii pe malul Dunării</div>`)[0];
+            popup_1050a67fb3542a7e000d1ef9850e5550.setContent(html_3f4e1193aebe46fb354fbd94e5a4489a);
+        
+
+        marker_3f30c9e21af6043d5837f4a888d44ad5.bindPopup(popup_1050a67fb3542a7e000d1ef9850e5550)
+        ;
+
+        
+    
+    
+            marker_3f30c9e21af6043d5837f4a888d44ad5.bindTooltip(
+                `<div>
+                     4. Pantofii pe malul Dunării
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9fc10094870b0a69612b23176696fbbb = L.marker(
+                [47.498, 19.0456],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_bd8a81ac8cb3f7ec114487da936e1992 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_9fc10094870b0a69612b23176696fbbb.setIcon(icon_bd8a81ac8cb3f7ec114487da936e1992);
+        
+    
+        var popup_3e10256662cfc7626941871aaef8dcfa = L.popup({"maxWidth": "100%"});
+
+        
+            var html_351a3ea1e8339d6c87f61215798eb981 = $(`<div id="html_351a3ea1e8339d6c87f61215798eb981" style="width: 100.0%; height: 100.0%;">5. Podul cu Lanțuri</div>`)[0];
+            popup_3e10256662cfc7626941871aaef8dcfa.setContent(html_351a3ea1e8339d6c87f61215798eb981);
+        
+
+        marker_9fc10094870b0a69612b23176696fbbb.bindPopup(popup_3e10256662cfc7626941871aaef8dcfa)
+        ;
+
+        
+    
+    
+            marker_9fc10094870b0a69612b23176696fbbb.bindTooltip(
+                `<div>
+                     5. Podul cu Lanțuri
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_57bf1b7295ce8568d04f62b6fc292a1e = L.marker(
+                [47.5016, 19.0524],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_cb972801a7b8c8167268ded6fc22fb9e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_57bf1b7295ce8568d04f62b6fc292a1e.setIcon(icon_cb972801a7b8c8167268ded6fc22fb9e);
+        
+    
+        var popup_7752788b0a4ef28eb70fd59ff375c9b6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d528dd93b7afe98d38692565329b2914 = $(`<div id="html_d528dd93b7afe98d38692565329b2914" style="width: 100.0%; height: 100.0%;">6. Statuia Polițistului</div>`)[0];
+            popup_7752788b0a4ef28eb70fd59ff375c9b6.setContent(html_d528dd93b7afe98d38692565329b2914);
+        
+
+        marker_57bf1b7295ce8568d04f62b6fc292a1e.bindPopup(popup_7752788b0a4ef28eb70fd59ff375c9b6)
+        ;
+
+        
+    
+    
+            marker_57bf1b7295ce8568d04f62b6fc292a1e.bindTooltip(
+                `<div>
+                     6. Statuia Polițistului
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_bbc88df7deb4afed1980f3720adf7459 = L.marker(
+                [47.5009, 19.0534],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_c323e2618ea446212a266cb2cc27c135 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_bbc88df7deb4afed1980f3720adf7459.setIcon(icon_c323e2618ea446212a266cb2cc27c135);
+        
+    
+        var popup_7b4b2fab9a9aefa98d6241650c9e4a31 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_23eb42e966735f59212e024bc0d3d564 = $(`<div id="html_23eb42e966735f59212e024bc0d3d564" style="width: 100.0%; height: 100.0%;">7. Bazilica Sfântul Ștefan</div>`)[0];
+            popup_7b4b2fab9a9aefa98d6241650c9e4a31.setContent(html_23eb42e966735f59212e024bc0d3d564);
+        
+
+        marker_bbc88df7deb4afed1980f3720adf7459.bindPopup(popup_7b4b2fab9a9aefa98d6241650c9e4a31)
+        ;
+
+        
+    
+    
+            marker_bbc88df7deb4afed1980f3720adf7459.bindTooltip(
+                `<div>
+                     7. Bazilica Sfântul Ștefan
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1c51fd3e6f447934c8bb1dafb435b8fd = L.marker(
+                [47.4972, 19.0705],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_f7bbe5d9a689086fd172e9cb74870dc3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_1c51fd3e6f447934c8bb1dafb435b8fd.setIcon(icon_f7bbe5d9a689086fd172e9cb74870dc3);
+        
+    
+        var popup_5c5b74712d1487092fdc61626054a425 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_954bc28bb886c0db4e8c988d679abd8b = $(`<div id="html_954bc28bb886c0db4e8c988d679abd8b" style="width: 100.0%; height: 100.0%;">Prânz – New York Cafe</div>`)[0];
+            popup_5c5b74712d1487092fdc61626054a425.setContent(html_954bc28bb886c0db4e8c988d679abd8b);
+        
+
+        marker_1c51fd3e6f447934c8bb1dafb435b8fd.bindPopup(popup_5c5b74712d1487092fdc61626054a425)
+        ;
+
+        
+    
+    
+            marker_1c51fd3e6f447934c8bb1dafb435b8fd.bindTooltip(
+                `<div>
+                     Prânz – New York Cafe
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e17356f1c2abd5b1a1482d82adece93b = L.marker(
+                [47.4938, 19.0539],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_01d978e9fccac322cf27be538b1d2d0e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_e17356f1c2abd5b1a1482d82adece93b.setIcon(icon_01d978e9fccac322cf27be538b1d2d0e);
+        
+    
+        var popup_18de5c9865ec648bd23776f990f43dcc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_63eb390a4a58bd05af2c8a00754d68c0 = $(`<div id="html_63eb390a4a58bd05af2c8a00754d68c0" style="width: 100.0%; height: 100.0%;">8. Strada Váci</div>`)[0];
+            popup_18de5c9865ec648bd23776f990f43dcc.setContent(html_63eb390a4a58bd05af2c8a00754d68c0);
+        
+
+        marker_e17356f1c2abd5b1a1482d82adece93b.bindPopup(popup_18de5c9865ec648bd23776f990f43dcc)
+        ;
+
+        
+    
+    
+            marker_e17356f1c2abd5b1a1482d82adece93b.bindTooltip(
+                `<div>
+                     8. Strada Váci
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6c150d6e35ababf72f3142a46a8b6f1d = L.marker(
+                [47.4909, 19.0577],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_d8ed95dd7200a0fac0245394c9d12c4f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_6c150d6e35ababf72f3142a46a8b6f1d.setIcon(icon_d8ed95dd7200a0fac0245394c9d12c4f);
+        
+    
+        var popup_145b655d46430781a631ae1148394ece = L.popup({"maxWidth": "100%"});
+
+        
+            var html_be636318364ca4d408206833bf491ae0 = $(`<div id="html_be636318364ca4d408206833bf491ae0" style="width: 100.0%; height: 100.0%;">9. Pop&Roll Art Toilet</div>`)[0];
+            popup_145b655d46430781a631ae1148394ece.setContent(html_be636318364ca4d408206833bf491ae0);
+        
+
+        marker_6c150d6e35ababf72f3142a46a8b6f1d.bindPopup(popup_145b655d46430781a631ae1148394ece)
+        ;
+
+        
+    
+    
+            marker_6c150d6e35ababf72f3142a46a8b6f1d.bindTooltip(
+                `<div>
+                     9. Pop&Roll Art Toilet
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2424c8a0cd2c08d26fb58fe9cd3efc71 = L.marker(
+                [47.489, 19.058],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_5b6fcbe2a26316080b10323b545affe2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2424c8a0cd2c08d26fb58fe9cd3efc71.setIcon(icon_5b6fcbe2a26316080b10323b545affe2);
+        
+    
+        var popup_e864a64b6e8c726aa2e9d916aa298638 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_838886ebfe865ff913001e52c33bb9fd = $(`<div id="html_838886ebfe865ff913001e52c33bb9fd" style="width: 100.0%; height: 100.0%;">10. Hala Centrală</div>`)[0];
+            popup_e864a64b6e8c726aa2e9d916aa298638.setContent(html_838886ebfe865ff913001e52c33bb9fd);
+        
+
+        marker_2424c8a0cd2c08d26fb58fe9cd3efc71.bindPopup(popup_e864a64b6e8c726aa2e9d916aa298638)
+        ;
+
+        
+    
+    
+            marker_2424c8a0cd2c08d26fb58fe9cd3efc71.bindTooltip(
+                `<div>
+                     10. Hala Centrală
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1555eb9c1f6abbde4de9c69373322e2b = L.marker(
+                [47.4989, 19.046],
+                {}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+    
+            var icon_f3fd0353f9c0962ea010e233a45240e8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_1555eb9c1f6abbde4de9c69373322e2b.setIcon(icon_f3fd0353f9c0962ea010e233a45240e8);
+        
+    
+        var popup_828e134373e99d46256432bc5417308e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cdd2cf7a78ff9677eb2bcd5658e5f14d = $(`<div id="html_cdd2cf7a78ff9677eb2bcd5658e5f14d" style="width: 100.0%; height: 100.0%;">11. Croazieră pe Dunăre</div>`)[0];
+            popup_828e134373e99d46256432bc5417308e.setContent(html_cdd2cf7a78ff9677eb2bcd5658e5f14d);
+        
+
+        marker_1555eb9c1f6abbde4de9c69373322e2b.bindPopup(popup_828e134373e99d46256432bc5417308e)
+        ;
+
+        
+    
+    
+            marker_1555eb9c1f6abbde4de9c69373322e2b.bindTooltip(
+                `<div>
+                     11. Croazieră pe Dunăre
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_c4a6aae07c5bfdbd9a1e4727a9de0a86 = L.polyline(
+                [[47.5076, 19.0452], [47.5062, 19.0496], [47.5065, 19.0501], [47.5047, 19.0445], [47.498, 19.0456], [47.5016, 19.0524], [47.5009, 19.0534], [47.4972, 19.0705], [47.4938, 19.0539], [47.4909, 19.0577], [47.489, 19.058], [47.4989, 19.046]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_b1da0f3ae2ec6d37bd039ddb7bdaf830);
+        
+</script>
+</html>
